@@ -1,0 +1,115 @@
+:root {
+  --bg: #f5f7fb;
+  --text: #222;
+  --card: white;
+  --primary: #3b5998;
+  --accent: #ffb703;
+}
+
+[data-theme="dark"] {
+  --bg: #0e1117;
+  --text: #e5e7eb;
+  --card: #1a1f2a;
+  --primary: #90cdf4;
+  --accent: #fcd34d;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 40px;
+  transition: all 0.3s ease;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+h1 {
+  color: var(--primary);
+}
+
+#fennecZone {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+#fennecImg {
+  width: 100px;
+  height: auto;
+  transition: transform 0.5s ease;
+}
+
+#fennecZone p {
+  font-style: italic;
+  color: var(--primary);
+  margin-top: 10px;
+}
+
+.card {
+  background: var(--card);
+  border-radius: 10px;
+  padding: 20px;
+  margin: 20px auto;
+  width: 85%;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: background 0.3s ease;
+}
+
+button {
+  background: var(--primary);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover { background: var(--accent); color: black; }
+
+input {
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 5px;
+  margin: 5px 0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: center;
+}
+
+th {
+  background: var(--primary);
+  color: white;
+  cursor: pointer;
+}
+
+canvas {
+  width: 100%;
+  height: 180px;
+  margin-top: 20px;
+}
+
+footer {
+  text-align: center;
+  margin-top: 40px;
+  color: var(--primary);
+}
+
+.signature {
+  font-weight: bold;
+  color: var(--accent);
+}
